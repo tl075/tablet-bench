@@ -1,0 +1,46 @@
+name: Update Tablet Prices
+
+on:
+  schedule:
+    # 毎日 日本時間 06:00（UTC 21:00）に自動実行
+    - cron: '0 21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: 'updater/requirements.txt'
+
+      - name: Install dependencies
+        run: pip install -r updater/requirements.txt
+
+      - name: Fetch latest tablet prices
+        env:
+          # GitHub リポジトリの Settings > Secrets and variables > Actions に
+          # 無料の楽天アプリIDを登録すると、楽天市場の新品・中古価格が毎日自動更新されます
+          RAKUTEN_APP_ID: ${{ secrets.RAKUTEN_APP_ID }}
+        run: python updater/update_prices.py
+
+      - name: Commit updated prices if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet data/prices.json; then
+            echo "No price changes detected."
+          else
+            git add data/prices.json
+            git commit -m "chore: update tablet prices ($(date +'%Y-%m-%d'))"
+            git push
+          fi

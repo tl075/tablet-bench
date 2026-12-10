@@ -1,0 +1,3847 @@
+{
+  "updatedAt": "2026-12-10T06:00:00+09:00",
+  "updateMode": "initial-baseline",
+  "note": "GitHub Actions（updater/update_prices.py）により毎日自動更新されます。終売モデルは中古相場と検索リンクを表示します。",
+  "items": {
+    "ipad-1": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/112614",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=%E5%88%9D%E4%BB%A3+iPad+A1219&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/%E5%88%9D%E4%BB%A3+iPad+A1219/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 3800,
+        "url": "https://jp.mercari.com/search?keyword=%E5%88%9D%E4%BB%A3%20iPad%20A1219&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 4980,
+        "url": "https://iosys.co.jp/items?q=%E5%88%9D%E4%BB%A3+iPad+A1219",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-2": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/112609",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+2+Wi-Fi&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+2+Wi-Fi/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 3200,
+        "url": "https://jp.mercari.com/search?keyword=iPad%202%20Wi-Fi&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 4480,
+        "url": "https://iosys.co.jp/items?q=iPad+2+Wi-Fi",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-3": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/112605",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+%E7%AC%AC3%E4%B8%96%E4%BB%A3+Wi-Fi&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+%E7%AC%AC3%E4%B8%96%E4%BB%A3+Wi-Fi/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 3800,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20%E7%AC%AC3%E4%B8%96%E4%BB%A3%20Wi-Fi&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 4980,
+        "url": "https://iosys.co.jp/items?q=iPad+%E7%AC%AC3%E4%B8%96%E4%BB%A3+Wi-Fi",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-4": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/112598",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+%E7%AC%AC4%E4%B8%96%E4%BB%A3+Wi-Fi&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+%E7%AC%AC4%E4%B8%96%E4%BB%A3+Wi-Fi/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 4200,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20%E7%AC%AC4%E4%B8%96%E4%BB%A3%20Wi-Fi&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 5980,
+        "url": "https://iosys.co.jp/items?q=iPad+%E7%AC%AC4%E4%B8%96%E4%BB%A3+Wi-Fi",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-5": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111960",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+%E7%AC%AC5%E4%B8%96%E4%BB%A3+32GB&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+%E7%AC%AC5%E4%B8%96%E4%BB%A3+32GB/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 9800,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20%E7%AC%AC5%E4%B8%96%E4%BB%A3%2032GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 12800,
+        "url": "https://iosys.co.jp/items?q=iPad+%E7%AC%AC5%E4%B8%96%E4%BB%A3+32GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-6": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111957",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+%E7%AC%AC6%E4%B8%96%E4%BB%A3+32GB&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+%E7%AC%AC6%E4%B8%96%E4%BB%A3+32GB/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 13800,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20%E7%AC%AC6%E4%B8%96%E4%BB%A3%2032GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 16800,
+        "url": "https://iosys.co.jp/items?q=iPad+%E7%AC%AC6%E4%B8%96%E4%BB%A3+32GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-7": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111911",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+%E7%AC%AC7%E4%B8%96%E4%BB%A3+32GB&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+%E7%AC%AC7%E4%B8%96%E4%BB%A3+32GB/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 17800,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20%E7%AC%AC7%E4%B8%96%E4%BB%A3%2032GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 21800,
+        "url": "https://iosys.co.jp/items?q=iPad+%E7%AC%AC7%E4%B8%96%E4%BB%A3+32GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-8": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/118451",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+%E7%AC%AC8%E4%B8%96%E4%BB%A3+32GB&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+%E7%AC%AC8%E4%B8%96%E4%BB%A3+32GB/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 22800,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20%E7%AC%AC8%E4%B8%96%E4%BB%A3%2032GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 26800,
+        "url": "https://iosys.co.jp/items?q=iPad+%E7%AC%AC8%E4%B8%96%E4%BB%A3+32GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-9": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111898",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 46800,
+        "url": "https://www.amazon.co.jp/s?k=iPad+%E7%AC%AC9%E4%B8%96%E4%BB%A3+64GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 47800,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+%E7%AC%AC9%E4%B8%96%E4%BB%A3+64GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 29800,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20%E7%AC%AC9%E4%B8%96%E4%BB%A3%2064GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 34800,
+        "url": "https://iosys.co.jp/items?q=iPad+%E7%AC%AC9%E4%B8%96%E4%BB%A3+64GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-10": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111889",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 55800,
+        "url": "https://www.amazon.co.jp/s?k=iPad+%E7%AC%AC10%E4%B8%96%E4%BB%A3+64GB+Wi-Fi&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 56800,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+%E7%AC%AC10%E4%B8%96%E4%BB%A3+64GB+Wi-Fi/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 42000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20%E7%AC%AC10%E4%B8%96%E4%BB%A3%2064GB%20Wi-Fi&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 45800,
+        "url": "https://iosys.co.jp/items?q=iPad+%E7%AC%AC10%E4%B8%96%E4%BB%A3+64GB+Wi-Fi",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-a16": {
+      "official": {
+        "price": 74800,
+        "url": "https://www.apple.com/jp/ipad-11/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 72800,
+        "url": "https://www.amazon.co.jp/s?k=iPad+A16+128GB+Wi-Fi&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 73800,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+A16+128GB+Wi-Fi/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 59800,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20A16%20128GB%20Wi-Fi&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 62800,
+        "url": "https://iosys.co.jp/items?q=iPad+A16+128GB+Wi-Fi",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-mini-1": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111971",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+mini+%E5%88%9D%E4%BB%A3+A1432&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+mini+%E5%88%9D%E4%BB%A3+A1432/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 2800,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20mini%20%E5%88%9D%E4%BB%A3%20A1432&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 3980,
+        "url": "https://iosys.co.jp/items?q=iPad+mini+%E5%88%9D%E4%BB%A3+A1432",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-mini-2": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111969",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+mini+2+Wi-Fi&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+mini+2+Wi-Fi/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 3800,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20mini%202%20Wi-Fi&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 4980,
+        "url": "https://iosys.co.jp/items?q=iPad+mini+2+Wi-Fi",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-mini-3": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111968",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+mini+3+Wi-Fi&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+mini+3+Wi-Fi/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 4800,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20mini%203%20Wi-Fi&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 5980,
+        "url": "https://iosys.co.jp/items?q=iPad+mini+3+Wi-Fi",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-mini-4": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111967",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+mini+4+Wi-Fi&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+mini+4+Wi-Fi/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 8500,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20mini%204%20Wi-Fi&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 11800,
+        "url": "https://iosys.co.jp/items?q=iPad+mini+4+Wi-Fi",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-mini-5": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111906",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+mini+%E7%AC%AC5%E4%B8%96%E4%BB%A3+64GB&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+mini+%E7%AC%AC5%E4%B8%96%E4%BB%A3+64GB/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 24800,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20mini%20%E7%AC%AC5%E4%B8%96%E4%BB%A3%2064GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 29800,
+        "url": "https://iosys.co.jp/items?q=iPad+mini+%E7%AC%AC5%E4%B8%96%E4%BB%A3+64GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-mini-6": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111886",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 69800,
+        "url": "https://www.amazon.co.jp/s?k=iPad+mini+%E7%AC%AC6%E4%B8%96%E4%BB%A3+64GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 71800,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+mini+%E7%AC%AC6%E4%B8%96%E4%BB%A3+64GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 49800,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20mini%20%E7%AC%AC6%E4%B8%96%E4%BB%A3%2064GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 54800,
+        "url": "https://iosys.co.jp/items?q=iPad+mini+%E7%AC%AC6%E4%B8%96%E4%BB%A3+64GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-mini-a17pro": {
+      "official": {
+        "price": 99800,
+        "url": "https://www.apple.com/jp/ipad-mini/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 94800,
+        "url": "https://www.amazon.co.jp/s?k=iPad+mini+A17+Pro+128GB+Wi-Fi&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 95800,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+mini+A17+Pro+128GB+Wi-Fi/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 74000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20mini%20A17%20Pro%20128GB%20Wi-Fi&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 77800,
+        "url": "https://iosys.co.jp/items?q=iPad+mini+A17+Pro+128GB+Wi-Fi",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-mini-a20pro": {
+      "official": {
+        "price": 119800,
+        "url": "https://www.apple.com/jp/ipad-mini/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 119800,
+        "url": "https://www.amazon.co.jp/s?k=iPad+mini+A20+Pro+128GB+Wi-Fi&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 121800,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+mini+A20+Pro+128GB+Wi-Fi/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 102000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20mini%20A20%20Pro%20128GB%20Wi-Fi&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 106800,
+        "url": "https://iosys.co.jp/items?q=iPad+mini+A20+Pro+128GB+Wi-Fi",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-air-1": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111943",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Air+%E5%88%9D%E4%BB%A3+Wi-Fi&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Air+%E5%88%9D%E4%BB%A3+Wi-Fi/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 4500,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Air%20%E5%88%9D%E4%BB%A3%20Wi-Fi&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 5980,
+        "url": "https://iosys.co.jp/items?q=iPad+Air+%E5%88%9D%E4%BB%A3+Wi-Fi",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-air-2": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/112017",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Air+2+Wi-Fi&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Air+2+Wi-Fi/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 7800,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Air%202%20Wi-Fi&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 9980,
+        "url": "https://iosys.co.jp/items?q=iPad+Air+2+Wi-Fi",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-air-3": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111939",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Air+%E7%AC%AC3%E4%B8%96%E4%BB%A3+64GB&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Air+%E7%AC%AC3%E4%B8%96%E4%BB%A3+64GB/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 22800,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Air%20%E7%AC%AC3%E4%B8%96%E4%BB%A3%2064GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 26800,
+        "url": "https://iosys.co.jp/items?q=iPad+Air+%E7%AC%AC3%E4%B8%96%E4%BB%A3+64GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-air-4": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111905",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Air+%E7%AC%AC4%E4%B8%96%E4%BB%A3+64GB&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Air+%E7%AC%AC4%E4%B8%96%E4%BB%A3+64GB/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 41000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Air%20%E7%AC%AC4%E4%B8%96%E4%BB%A3%2064GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 45800,
+        "url": "https://iosys.co.jp/items?q=iPad+Air+%E7%AC%AC4%E4%B8%96%E4%BB%A3+64GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-air-5": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111887",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 82800,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Air+%E7%AC%AC5%E4%B8%96%E4%BB%A3+M1+64GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 84800,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Air+%E7%AC%AC5%E4%B8%96%E4%BB%A3+M1+64GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 56000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Air%20%E7%AC%AC5%E4%B8%96%E4%BB%A3%20M1%2064GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 62800,
+        "url": "https://iosys.co.jp/items?q=iPad+Air+%E7%AC%AC5%E4%B8%96%E4%BB%A3+M1+64GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-air-11-m2": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/119894",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 89800,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Air+11%E3%82%A4%E3%83%B3%E3%83%81+M2+128GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 91800,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Air+11%E3%82%A4%E3%83%B3%E3%83%81+M2+128GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 74000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Air%2011%E3%82%A4%E3%83%B3%E3%83%81%20M2%20128GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 79800,
+        "url": "https://iosys.co.jp/items?q=iPad+Air+11%E3%82%A4%E3%83%B3%E3%83%81+M2+128GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-air-13-m2": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/119893",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 118800,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Air+13%E3%82%A4%E3%83%B3%E3%83%81+M2+128GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 121800,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Air+13%E3%82%A4%E3%83%B3%E3%83%81+M2+128GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 96000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Air%2013%E3%82%A4%E3%83%B3%E3%83%81%20M2%20128GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 102800,
+        "url": "https://iosys.co.jp/items?q=iPad+Air+13%E3%82%A4%E3%83%B3%E3%83%81+M2+128GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-air-11-m3": {
+      "official": {
+        "price": 98800,
+        "url": "https://www.apple.com/jp/ipad-air/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 96800,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Air+11%E3%82%A4%E3%83%B3%E3%83%81+M3+128GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 98800,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Air+11%E3%82%A4%E3%83%B3%E3%83%81+M3+128GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 82000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Air%2011%E3%82%A4%E3%83%B3%E3%83%81%20M3%20128GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 86800,
+        "url": "https://iosys.co.jp/items?q=iPad+Air+11%E3%82%A4%E3%83%B3%E3%83%81+M3+128GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-air-13-m3": {
+      "official": {
+        "price": 128800,
+        "url": "https://www.apple.com/jp/ipad-air/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 124800,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Air+13%E3%82%A4%E3%83%B3%E3%83%81+M3+128GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 126800,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Air+13%E3%82%A4%E3%83%B3%E3%83%81+M3+128GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 108000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Air%2013%E3%82%A4%E3%83%B3%E3%83%81%20M3%20128GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 114800,
+        "url": "https://iosys.co.jp/items?q=iPad+Air+13%E3%82%A4%E3%83%B3%E3%83%81+M3+128GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-air-11-m4": {
+      "official": {
+        "price": 129800,
+        "url": "https://www.apple.com/jp/ipad-air/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 125800,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Air+11%E3%82%A4%E3%83%B3%E3%83%81+M4+128GB+Wi-Fi&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 127800,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Air+11%E3%82%A4%E3%83%B3%E3%83%81+M4+128GB+Wi-Fi/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 105000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Air%2011%E3%82%A4%E3%83%B3%E3%83%81%20M4%20128GB%20Wi-Fi&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 109800,
+        "url": "https://iosys.co.jp/items?q=iPad+Air+11%E3%82%A4%E3%83%B3%E3%83%81+M4+128GB+Wi-Fi",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-air-13-m4": {
+      "official": {
+        "price": 169800,
+        "url": "https://www.apple.com/jp/ipad-air/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 164800,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Air+13%E3%82%A4%E3%83%B3%E3%83%81+M4+128GB+Wi-Fi&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 166800,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Air+13%E3%82%A4%E3%83%B3%E3%83%81+M4+128GB+Wi-Fi/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 138000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Air%2013%E3%82%A4%E3%83%B3%E3%83%81%20M4%20128GB%20Wi-Fi&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 144800,
+        "url": "https://iosys.co.jp/items?q=iPad+Air+13%E3%82%A4%E3%83%B3%E3%83%81+M4+128GB+Wi-Fi",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-pro-129-1": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111975",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Pro+12.9+%E7%AC%AC1%E4%B8%96%E4%BB%A3&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Pro+12.9+%E7%AC%AC1%E4%B8%96%E4%BB%A3/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 17800,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Pro%2012.9%20%E7%AC%AC1%E4%B8%96%E4%BB%A3&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 22800,
+        "url": "https://iosys.co.jp/items?q=iPad+Pro+12.9+%E7%AC%AC1%E4%B8%96%E4%BB%A3",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-pro-97": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111965",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Pro+9.7%E3%82%A4%E3%83%B3%E3%83%81+Wi-Fi&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Pro+9.7%E3%82%A4%E3%83%B3%E3%83%81+Wi-Fi/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 11800,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Pro%209.7%E3%82%A4%E3%83%B3%E3%83%81%20Wi-Fi&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 15800,
+        "url": "https://iosys.co.jp/items?q=iPad+Pro+9.7%E3%82%A4%E3%83%B3%E3%83%81+Wi-Fi",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-pro-105": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111927",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Pro+10.5%E3%82%A4%E3%83%B3%E3%83%81+64GB&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Pro+10.5%E3%82%A4%E3%83%B3%E3%83%81+64GB/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 17500,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Pro%2010.5%E3%82%A4%E3%83%B3%E3%83%81%2064GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 21800,
+        "url": "https://iosys.co.jp/items?q=iPad+Pro+10.5%E3%82%A4%E3%83%B3%E3%83%81+64GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-pro-129-2": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111964",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Pro+12.9+%E7%AC%AC2%E4%B8%96%E4%BB%A3&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Pro+12.9+%E7%AC%AC2%E4%B8%96%E4%BB%A3/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 24800,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Pro%2012.9%20%E7%AC%AC2%E4%B8%96%E4%BB%A3&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 29800,
+        "url": "https://iosys.co.jp/items?q=iPad+Pro+12.9+%E7%AC%AC2%E4%B8%96%E4%BB%A3",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-pro-11-1": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111974",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Pro+11+%E7%AC%AC1%E4%B8%96%E4%BB%A3+64GB&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Pro+11+%E7%AC%AC1%E4%B8%96%E4%BB%A3+64GB/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 42800,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Pro%2011%20%E7%AC%AC1%E4%B8%96%E4%BB%A3%2064GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 49800,
+        "url": "https://iosys.co.jp/items?q=iPad+Pro+11+%E7%AC%AC1%E4%B8%96%E4%BB%A3+64GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-pro-129-3": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111979",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Pro+12.9+%E7%AC%AC3%E4%B8%96%E4%BB%A3&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Pro+12.9+%E7%AC%AC3%E4%B8%96%E4%BB%A3/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 52000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Pro%2012.9%20%E7%AC%AC3%E4%B8%96%E4%BB%A3&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 59800,
+        "url": "https://iosys.co.jp/items?q=iPad+Pro+12.9+%E7%AC%AC3%E4%B8%96%E4%BB%A3",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-pro-11-2": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/118452",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Pro+11+%E7%AC%AC2%E4%B8%96%E4%BB%A3+128GB&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Pro+11+%E7%AC%AC2%E4%B8%96%E4%BB%A3+128GB/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 56000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Pro%2011%20%E7%AC%AC2%E4%B8%96%E4%BB%A3%20128GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 63800,
+        "url": "https://iosys.co.jp/items?q=iPad+Pro+11+%E7%AC%AC2%E4%B8%96%E4%BB%A3+128GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-pro-129-4": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111977",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Pro+12.9+%E7%AC%AC4%E4%B8%96%E4%BB%A3&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Pro+12.9+%E7%AC%AC4%E4%B8%96%E4%BB%A3/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 65000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Pro%2012.9%20%E7%AC%AC4%E4%B8%96%E4%BB%A3&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 74800,
+        "url": "https://iosys.co.jp/items?q=iPad+Pro+12.9+%E7%AC%AC4%E4%B8%96%E4%BB%A3",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-pro-11-m1": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111897",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Pro+11+%E7%AC%AC3%E4%B8%96%E4%BB%A3+M1+128GB&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Pro+11+%E7%AC%AC3%E4%B8%96%E4%BB%A3+M1+128GB/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 74000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Pro%2011%20%E7%AC%AC3%E4%B8%96%E4%BB%A3%20M1%20128GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 82800,
+        "url": "https://iosys.co.jp/items?q=iPad+Pro+11+%E7%AC%AC3%E4%B8%96%E4%BB%A3+M1+128GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-pro-129-m1": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111896",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Pro+12.9+%E7%AC%AC5%E4%B8%96%E4%BB%A3+M1&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Pro+12.9+%E7%AC%AC5%E4%B8%96%E4%BB%A3+M1/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 89000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Pro%2012.9%20%E7%AC%AC5%E4%B8%96%E4%BB%A3%20M1&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 98800,
+        "url": "https://iosys.co.jp/items?q=iPad+Pro+12.9+%E7%AC%AC5%E4%B8%96%E4%BB%A3+M1",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-pro-11-m2": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111842",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 124800,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Pro+11+%E7%AC%AC4%E4%B8%96%E4%BB%A3+M2+128GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 126800,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Pro+11+%E7%AC%AC4%E4%B8%96%E4%BB%A3+M2+128GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 92000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Pro%2011%20%E7%AC%AC4%E4%B8%96%E4%BB%A3%20M2%20128GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 99800,
+        "url": "https://iosys.co.jp/items?q=iPad+Pro+11+%E7%AC%AC4%E4%B8%96%E4%BB%A3+M2+128GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-pro-129-m2": {
+      "official": {
+        "price": null,
+        "url": "https://support.apple.com/ja-jp/111841",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 158000,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Pro+12.9+%E7%AC%AC6%E4%B8%96%E4%BB%A3+M2&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 162000,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Pro+12.9+%E7%AC%AC6%E4%B8%96%E4%BB%A3+M2/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 114000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Pro%2012.9%20%E7%AC%AC6%E4%B8%96%E4%BB%A3%20M2&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 122800,
+        "url": "https://iosys.co.jp/items?q=iPad+Pro+12.9+%E7%AC%AC6%E4%B8%96%E4%BB%A3+M2",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-pro-11-m4": {
+      "official": {
+        "price": 168800,
+        "url": "https://support.apple.com/ja-jp/119892",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 159800,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Pro+11%E3%82%A4%E3%83%B3%E3%83%81+M4+256GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 163800,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Pro+11%E3%82%A4%E3%83%B3%E3%83%81+M4+256GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 134000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Pro%2011%E3%82%A4%E3%83%B3%E3%83%81%20M4%20256GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 142800,
+        "url": "https://iosys.co.jp/items?q=iPad+Pro+11%E3%82%A4%E3%83%B3%E3%83%81+M4+256GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-pro-13-m4": {
+      "official": {
+        "price": 218800,
+        "url": "https://support.apple.com/ja-jp/119891",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 206800,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Pro+13%E3%82%A4%E3%83%B3%E3%83%81+M4+256GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 211800,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Pro+13%E3%82%A4%E3%83%B3%E3%83%81+M4+256GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 175000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Pro%2013%E3%82%A4%E3%83%B3%E3%83%81%20M4%20256GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 184800,
+        "url": "https://iosys.co.jp/items?q=iPad+Pro+13%E3%82%A4%E3%83%B3%E3%83%81+M4+256GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-pro-11-m5": {
+      "official": {
+        "price": 209800,
+        "url": "https://www.apple.com/jp/ipad-pro/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 204800,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Pro+11%E3%82%A4%E3%83%B3%E3%83%81+M5+256GB+Wi-Fi&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 206800,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Pro+11%E3%82%A4%E3%83%B3%E3%83%81+M5+256GB+Wi-Fi/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 172000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Pro%2011%E3%82%A4%E3%83%B3%E3%83%81%20M5%20256GB%20Wi-Fi&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 179800,
+        "url": "https://iosys.co.jp/items?q=iPad+Pro+11%E3%82%A4%E3%83%B3%E3%83%81+M5+256GB+Wi-Fi",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "ipad-pro-13-m5": {
+      "official": {
+        "price": 269800,
+        "url": "https://www.apple.com/jp/ipad-pro/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 263800,
+        "url": "https://www.amazon.co.jp/s?k=iPad+Pro+13%E3%82%A4%E3%83%B3%E3%83%81+M5+256GB+Wi-Fi&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 265800,
+        "url": "https://search.rakuten.co.jp/search/mall/iPad+Pro+13%E3%82%A4%E3%83%B3%E3%83%81+M5+256GB+Wi-Fi/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 225000,
+        "url": "https://jp.mercari.com/search?keyword=iPad%20Pro%2013%E3%82%A4%E3%83%B3%E3%83%81%20M5%20256GB%20Wi-Fi&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 234800,
+        "url": "https://iosys.co.jp/items?q=iPad+Pro+13%E3%82%A4%E3%83%B3%E3%83%81+M5+256GB+Wi-Fi",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "mi-pad-1": {
+      "official": {
+        "price": null,
+        "url": "https://www.mi.com/jp/tablet/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Xiaomi+Mi+Pad+%E5%88%9D%E4%BB%A3&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Xiaomi+Mi+Pad+%E5%88%9D%E4%BB%A3/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 4800,
+        "url": "https://jp.mercari.com/search?keyword=Xiaomi%20Mi%20Pad%20%E5%88%9D%E4%BB%A3&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 5980,
+        "url": "https://iosys.co.jp/items?q=Xiaomi+Mi+Pad+%E5%88%9D%E4%BB%A3",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "mi-pad-2": {
+      "official": {
+        "price": null,
+        "url": "https://www.mi.com/jp/tablet/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Xiaomi+Mi+Pad+2&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Xiaomi+Mi+Pad+2/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 6500,
+        "url": "https://jp.mercari.com/search?keyword=Xiaomi%20Mi%20Pad%202&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 7980,
+        "url": "https://iosys.co.jp/items?q=Xiaomi+Mi+Pad+2",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "mi-pad-3": {
+      "official": {
+        "price": null,
+        "url": "https://www.mi.com/jp/tablet/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Xiaomi+Mi+Pad+3&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Xiaomi+Mi+Pad+3/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 8800,
+        "url": "https://jp.mercari.com/search?keyword=Xiaomi%20Mi%20Pad%203&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 10800,
+        "url": "https://iosys.co.jp/items?q=Xiaomi+Mi+Pad+3",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "mi-pad-4": {
+      "official": {
+        "price": null,
+        "url": "https://www.mi.com/jp/tablet/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Xiaomi+Mi+Pad+4&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Xiaomi+Mi+Pad+4/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 11800,
+        "url": "https://jp.mercari.com/search?keyword=Xiaomi%20Mi%20Pad%204&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 14800,
+        "url": "https://iosys.co.jp/items?q=Xiaomi+Mi+Pad+4",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "mi-pad-4-plus": {
+      "official": {
+        "price": null,
+        "url": "https://www.mi.com/jp/tablet/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Xiaomi+Mi+Pad+4+Plus&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Xiaomi+Mi+Pad+4+Plus/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 13800,
+        "url": "https://jp.mercari.com/search?keyword=Xiaomi%20Mi%20Pad%204%20Plus&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 16800,
+        "url": "https://iosys.co.jp/items?q=Xiaomi+Mi+Pad+4+Plus",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "xiaomi-pad-5": {
+      "official": {
+        "price": null,
+        "url": "https://www.mi.com/jp/product/xiaomi-pad-5/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 44800,
+        "url": "https://www.amazon.co.jp/s?k=Xiaomi+Pad+5+128GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 46800,
+        "url": "https://search.rakuten.co.jp/search/mall/Xiaomi+Pad+5+128GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 24800,
+        "url": "https://jp.mercari.com/search?keyword=Xiaomi%20Pad%205%20128GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 28800,
+        "url": "https://iosys.co.jp/items?q=Xiaomi+Pad+5+128GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "xiaomi-pad-5-pro": {
+      "official": {
+        "price": null,
+        "url": "https://www.mi.com/jp/tablet/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Xiaomi+Pad+5+Pro&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Xiaomi+Pad+5+Pro/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 29800,
+        "url": "https://jp.mercari.com/search?keyword=Xiaomi%20Pad%205%20Pro&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 34800,
+        "url": "https://iosys.co.jp/items?q=Xiaomi+Pad+5+Pro",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "xiaomi-pad-6": {
+      "official": {
+        "price": null,
+        "url": "https://www.mi.com/jp/product/xiaomi-pad-6/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 49800,
+        "url": "https://www.amazon.co.jp/s?k=Xiaomi+Pad+6+128GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 51800,
+        "url": "https://search.rakuten.co.jp/search/mall/Xiaomi+Pad+6+128GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 34000,
+        "url": "https://jp.mercari.com/search?keyword=Xiaomi%20Pad%206%20128GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 37800,
+        "url": "https://iosys.co.jp/items?q=Xiaomi+Pad+6+128GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "xiaomi-pad-6-pro": {
+      "official": {
+        "price": null,
+        "url": "https://www.mi.com/jp/tablet/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Xiaomi+Pad+6+Pro&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Xiaomi+Pad+6+Pro/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 43000,
+        "url": "https://jp.mercari.com/search?keyword=Xiaomi%20Pad%206%20Pro&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 47800,
+        "url": "https://iosys.co.jp/items?q=Xiaomi+Pad+6+Pro",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "xiaomi-pad-6-max-14": {
+      "official": {
+        "price": null,
+        "url": "https://www.mi.com/jp/tablet/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Xiaomi+Pad+6+Max+14&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Xiaomi+Pad+6+Max+14/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 62000,
+        "url": "https://jp.mercari.com/search?keyword=Xiaomi%20Pad%206%20Max%2014&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 69800,
+        "url": "https://iosys.co.jp/items?q=Xiaomi+Pad+6+Max+14",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "xiaomi-pad-6s-pro": {
+      "official": {
+        "price": 69800,
+        "url": "https://www.mi.com/jp/product/xiaomi-pad-6s-pro-124/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 64800,
+        "url": "https://www.amazon.co.jp/s?k=Xiaomi+Pad+6S+Pro+12.4&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 66800,
+        "url": "https://search.rakuten.co.jp/search/mall/Xiaomi+Pad+6S+Pro+12.4/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 49000,
+        "url": "https://jp.mercari.com/search?keyword=Xiaomi%20Pad%206S%20Pro%2012.4&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 52800,
+        "url": "https://iosys.co.jp/items?q=Xiaomi+Pad+6S+Pro+12.4",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "xiaomi-pad-7": {
+      "official": {
+        "price": 54980,
+        "url": "https://www.mi.com/jp/product/xiaomi-pad-7/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 49800,
+        "url": "https://www.amazon.co.jp/s?k=Xiaomi+Pad+7+128GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 51800,
+        "url": "https://search.rakuten.co.jp/search/mall/Xiaomi+Pad+7+128GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 39800,
+        "url": "https://jp.mercari.com/search?keyword=Xiaomi%20Pad%207%20128GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 42800,
+        "url": "https://iosys.co.jp/items?q=Xiaomi+Pad+7+128GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "xiaomi-pad-7-pro": {
+      "official": {
+        "price": 67980,
+        "url": "https://www.mi.com/jp/product/xiaomi-pad-7-pro/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 62800,
+        "url": "https://www.amazon.co.jp/s?k=Xiaomi+Pad+7+Pro&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 64800,
+        "url": "https://search.rakuten.co.jp/search/mall/Xiaomi+Pad+7+Pro/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 49500,
+        "url": "https://jp.mercari.com/search?keyword=Xiaomi%20Pad%207%20Pro&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 52800,
+        "url": "https://iosys.co.jp/items?q=Xiaomi+Pad+7+Pro",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "xiaomi-pad-8": {
+      "official": {
+        "price": 74980,
+        "url": "https://www.mi.com/jp/tablet/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 71980,
+        "url": "https://www.amazon.co.jp/s?k=Xiaomi+Pad+8+128GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 73980,
+        "url": "https://search.rakuten.co.jp/search/mall/Xiaomi+Pad+8+128GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 61000,
+        "url": "https://jp.mercari.com/search?keyword=Xiaomi%20Pad%208%20128GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 64800,
+        "url": "https://iosys.co.jp/items?q=Xiaomi+Pad+8+128GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "xiaomi-pad-8-pro": {
+      "official": {
+        "price": 89980,
+        "url": "https://www.mi.com/jp/tablet/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 86980,
+        "url": "https://www.amazon.co.jp/s?k=Xiaomi+Pad+8+Pro&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 88980,
+        "url": "https://search.rakuten.co.jp/search/mall/Xiaomi+Pad+8+Pro/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 73000,
+        "url": "https://jp.mercari.com/search?keyword=Xiaomi%20Pad%208%20Pro&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 76800,
+        "url": "https://iosys.co.jp/items?q=Xiaomi+Pad+8+Pro",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "redmi-pad-1": {
+      "official": {
+        "price": null,
+        "url": "https://www.mi.com/jp/product/redmi-pad/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Redmi+Pad+%E5%88%9D%E4%BB%A3+64GB&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Redmi+Pad+%E5%88%9D%E4%BB%A3+64GB/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 13800,
+        "url": "https://jp.mercari.com/search?keyword=Redmi%20Pad%20%E5%88%9D%E4%BB%A3%2064GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 16800,
+        "url": "https://iosys.co.jp/items?q=Redmi+Pad+%E5%88%9D%E4%BB%A3+64GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "redmi-pad-se": {
+      "official": {
+        "price": 21800,
+        "url": "https://www.mi.com/jp/product/redmi-pad-se/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 19800,
+        "url": "https://www.amazon.co.jp/s?k=Redmi+Pad+SE+11%E3%82%A4%E3%83%B3%E3%83%81+128GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 20800,
+        "url": "https://search.rakuten.co.jp/search/mall/Redmi+Pad+SE+11%E3%82%A4%E3%83%B3%E3%83%81+128GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 13500,
+        "url": "https://jp.mercari.com/search?keyword=Redmi%20Pad%20SE%2011%E3%82%A4%E3%83%B3%E3%83%81%20128GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 15800,
+        "url": "https://iosys.co.jp/items?q=Redmi+Pad+SE+11%E3%82%A4%E3%83%B3%E3%83%81+128GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "redmi-pad-pro": {
+      "official": {
+        "price": 41800,
+        "url": "https://www.mi.com/jp/product/redmi-pad-pro/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 36800,
+        "url": "https://www.amazon.co.jp/s?k=Redmi+Pad+Pro+128GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 38800,
+        "url": "https://search.rakuten.co.jp/search/mall/Redmi+Pad+Pro+128GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 27500,
+        "url": "https://jp.mercari.com/search?keyword=Redmi%20Pad%20Pro%20128GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 29800,
+        "url": "https://iosys.co.jp/items?q=Redmi+Pad+Pro+128GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "redmi-pad-se-87": {
+      "official": {
+        "price": 16980,
+        "url": "https://www.mi.com/jp/product/redmi-pad-se-8-7/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 14980,
+        "url": "https://www.amazon.co.jp/s?k=Redmi+Pad+SE+8.7&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 15980,
+        "url": "https://search.rakuten.co.jp/search/mall/Redmi+Pad+SE+8.7/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 11500,
+        "url": "https://jp.mercari.com/search?keyword=Redmi%20Pad%20SE%208.7&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 12800,
+        "url": "https://iosys.co.jp/items?q=Redmi+Pad+SE+8.7",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "redmi-pad-2": {
+      "official": {
+        "price": 21980,
+        "url": "https://www.mi.com/jp/tablet/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 20980,
+        "url": "https://www.amazon.co.jp/s?k=Redmi+Pad+2+128GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 21980,
+        "url": "https://search.rakuten.co.jp/search/mall/Redmi+Pad+2+128GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 16500,
+        "url": "https://jp.mercari.com/search?keyword=Redmi%20Pad%202%20128GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 17800,
+        "url": "https://iosys.co.jp/items?q=Redmi+Pad+2+128GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "redmi-pad-2-pro": {
+      "official": {
+        "price": 39980,
+        "url": "https://www.mi.com/jp/tablet/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 37800,
+        "url": "https://www.amazon.co.jp/s?k=Redmi+Pad+2+Pro+128GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 39800,
+        "url": "https://search.rakuten.co.jp/search/mall/Redmi+Pad+2+Pro+128GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 31000,
+        "url": "https://jp.mercari.com/search?keyword=Redmi%20Pad%202%20Pro%20128GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 33800,
+        "url": "https://iosys.co.jp/items?q=Redmi+Pad+2+Pro+128GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "redmi-pad-2-97": {
+      "official": {
+        "price": 27980,
+        "url": "https://www.mi.com/jp/tablet/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 26800,
+        "url": "https://www.amazon.co.jp/s?k=Redmi+Pad+2+9.7+4G&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 27980,
+        "url": "https://search.rakuten.co.jp/search/mall/Redmi+Pad+2+9.7+4G/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 21800,
+        "url": "https://jp.mercari.com/search?keyword=Redmi%20Pad%202%209.7%204G&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 23800,
+        "url": "https://iosys.co.jp/items?q=Redmi+Pad+2+9.7+4G",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "galaxy-tab-s7": {
+      "official": {
+        "price": null,
+        "url": "https://www.samsung.com/jp/tablets/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Galaxy+Tab+S7+128GB&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Galaxy+Tab+S7+128GB/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 32000,
+        "url": "https://jp.mercari.com/search?keyword=Galaxy%20Tab%20S7%20128GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 36800,
+        "url": "https://iosys.co.jp/items?q=Galaxy+Tab+S7+128GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "galaxy-tab-s7-plus": {
+      "official": {
+        "price": null,
+        "url": "https://www.samsung.com/jp/tablets/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Galaxy+Tab+S7%2B&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Galaxy+Tab+S7%2B/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 43000,
+        "url": "https://jp.mercari.com/search?keyword=Galaxy%20Tab%20S7%2B&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 48800,
+        "url": "https://iosys.co.jp/items?q=Galaxy+Tab+S7%2B",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "galaxy-tab-s8": {
+      "official": {
+        "price": null,
+        "url": "https://www.samsung.com/jp/tablets/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Galaxy+Tab+S8+128GB&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Galaxy+Tab+S8+128GB/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 46000,
+        "url": "https://jp.mercari.com/search?keyword=Galaxy%20Tab%20S8%20128GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 52800,
+        "url": "https://iosys.co.jp/items?q=Galaxy+Tab+S8+128GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "galaxy-tab-s8-plus": {
+      "official": {
+        "price": null,
+        "url": "https://www.samsung.com/jp/tablets/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Galaxy+Tab+S8%2B&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Galaxy+Tab+S8%2B/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 59800,
+        "url": "https://jp.mercari.com/search?keyword=Galaxy%20Tab%20S8%2B&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 66800,
+        "url": "https://iosys.co.jp/items?q=Galaxy+Tab+S8%2B",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "galaxy-tab-s8-ultra": {
+      "official": {
+        "price": null,
+        "url": "https://www.samsung.com/jp/tablets/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Galaxy+Tab+S8+Ultra&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Galaxy+Tab+S8+Ultra/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 86000,
+        "url": "https://jp.mercari.com/search?keyword=Galaxy%20Tab%20S8%20Ultra&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 94800,
+        "url": "https://iosys.co.jp/items?q=Galaxy+Tab+S8+Ultra",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "galaxy-tab-s9": {
+      "official": {
+        "price": null,
+        "url": "https://www.samsung.com/jp/tablets/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 108000,
+        "url": "https://www.amazon.co.jp/s?k=Galaxy+Tab+S9+128GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 112000,
+        "url": "https://search.rakuten.co.jp/search/mall/Galaxy+Tab+S9+128GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 74000,
+        "url": "https://jp.mercari.com/search?keyword=Galaxy%20Tab%20S9%20128GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 81800,
+        "url": "https://iosys.co.jp/items?q=Galaxy+Tab+S9+128GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "galaxy-tab-s9-plus": {
+      "official": {
+        "price": null,
+        "url": "https://www.samsung.com/jp/tablets/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 142000,
+        "url": "https://www.amazon.co.jp/s?k=Galaxy+Tab+S9%2B&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 148000,
+        "url": "https://search.rakuten.co.jp/search/mall/Galaxy+Tab+S9%2B/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 96000,
+        "url": "https://jp.mercari.com/search?keyword=Galaxy%20Tab%20S9%2B&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 104800,
+        "url": "https://iosys.co.jp/items?q=Galaxy+Tab+S9%2B",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "galaxy-tab-s9-ultra": {
+      "official": {
+        "price": null,
+        "url": "https://www.samsung.com/jp/tablets/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 169800,
+        "url": "https://www.amazon.co.jp/s?k=Galaxy+Tab+S9+Ultra&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 174800,
+        "url": "https://search.rakuten.co.jp/search/mall/Galaxy+Tab+S9+Ultra/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 118000,
+        "url": "https://jp.mercari.com/search?keyword=Galaxy%20Tab%20S9%20Ultra&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 128800,
+        "url": "https://iosys.co.jp/items?q=Galaxy+Tab+S9+Ultra",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "galaxy-tab-s9-fe": {
+      "official": {
+        "price": null,
+        "url": "https://www.samsung.com/jp/tablets/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 59800,
+        "url": "https://www.amazon.co.jp/s?k=Galaxy+Tab+S9+FE&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 61800,
+        "url": "https://search.rakuten.co.jp/search/mall/Galaxy+Tab+S9+FE/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 41000,
+        "url": "https://jp.mercari.com/search?keyword=Galaxy%20Tab%20S9%20FE&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 45800,
+        "url": "https://iosys.co.jp/items?q=Galaxy+Tab+S9+FE",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "galaxy-tab-s9-fe-plus": {
+      "official": {
+        "price": null,
+        "url": "https://www.samsung.com/jp/tablets/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 79800,
+        "url": "https://www.amazon.co.jp/s?k=Galaxy+Tab+S9+FE%2B&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 82800,
+        "url": "https://search.rakuten.co.jp/search/mall/Galaxy+Tab+S9+FE%2B/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 56000,
+        "url": "https://jp.mercari.com/search?keyword=Galaxy%20Tab%20S9%20FE%2B&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 61800,
+        "url": "https://iosys.co.jp/items?q=Galaxy+Tab+S9+FE%2B",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "galaxy-tab-s10-plus": {
+      "official": {
+        "price": 187440,
+        "url": "https://www.samsung.com/jp/tablets/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 168000,
+        "url": "https://www.amazon.co.jp/s?k=Galaxy+Tab+S10%2B&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 172000,
+        "url": "https://search.rakuten.co.jp/search/mall/Galaxy+Tab+S10%2B/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 126000,
+        "url": "https://jp.mercari.com/search?keyword=Galaxy%20Tab%20S10%2B&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 134800,
+        "url": "https://iosys.co.jp/items?q=Galaxy+Tab+S10%2B",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "galaxy-tab-s10-ultra": {
+      "official": {
+        "price": 219120,
+        "url": "https://www.samsung.com/jp/tablets/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 198000,
+        "url": "https://www.amazon.co.jp/s?k=Galaxy+Tab+S10+Ultra&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 204000,
+        "url": "https://search.rakuten.co.jp/search/mall/Galaxy+Tab+S10+Ultra/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 148000,
+        "url": "https://jp.mercari.com/search?keyword=Galaxy%20Tab%20S10%20Ultra&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 156800,
+        "url": "https://iosys.co.jp/items?q=Galaxy+Tab+S10+Ultra",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "galaxy-tab-s10-fe": {
+      "official": {
+        "price": 74800,
+        "url": "https://www.samsung.com/jp/tablets/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 69800,
+        "url": "https://www.amazon.co.jp/s?k=Galaxy+Tab+S10+FE&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 71800,
+        "url": "https://search.rakuten.co.jp/search/mall/Galaxy+Tab+S10+FE/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 56000,
+        "url": "https://jp.mercari.com/search?keyword=Galaxy%20Tab%20S10%20FE&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 59800,
+        "url": "https://iosys.co.jp/items?q=Galaxy+Tab+S10+FE",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "galaxy-tab-s10-fe-plus": {
+      "official": {
+        "price": 109010,
+        "url": "https://www.samsung.com/jp/tablets/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 102800,
+        "url": "https://www.amazon.co.jp/s?k=Galaxy+Tab+S10+FE%2B&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 104800,
+        "url": "https://search.rakuten.co.jp/search/mall/Galaxy+Tab+S10+FE%2B/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 82000,
+        "url": "https://jp.mercari.com/search?keyword=Galaxy%20Tab%20S10%20FE%2B&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 86800,
+        "url": "https://iosys.co.jp/items?q=Galaxy+Tab+S10+FE%2B",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "galaxy-tab-s11": {
+      "official": {
+        "price": 129030,
+        "url": "https://www.samsung.com/jp/tablets/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 122800,
+        "url": "https://www.amazon.co.jp/s?k=Galaxy+Tab+S11+128GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 125800,
+        "url": "https://search.rakuten.co.jp/search/mall/Galaxy+Tab+S11+128GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 98000,
+        "url": "https://jp.mercari.com/search?keyword=Galaxy%20Tab%20S11%20128GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 104800,
+        "url": "https://iosys.co.jp/items?q=Galaxy+Tab+S11+128GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "galaxy-tab-s11-ultra": {
+      "official": {
+        "price": 193600,
+        "url": "https://www.samsung.com/jp/tablets/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 184800,
+        "url": "https://www.amazon.co.jp/s?k=Galaxy+Tab+S11+Ultra&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 189800,
+        "url": "https://search.rakuten.co.jp/search/mall/Galaxy+Tab+S11+Ultra/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 152000,
+        "url": "https://jp.mercari.com/search?keyword=Galaxy%20Tab%20S11%20Ultra&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 159800,
+        "url": "https://iosys.co.jp/items?q=Galaxy+Tab+S11+Ultra",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "galaxy-tab-a8": {
+      "official": {
+        "price": null,
+        "url": "https://www.samsung.com/jp/tablets/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Galaxy+Tab+A8&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Galaxy+Tab+A8/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 13800,
+        "url": "https://jp.mercari.com/search?keyword=Galaxy%20Tab%20A8&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 16800,
+        "url": "https://iosys.co.jp/items?q=Galaxy+Tab+A8",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "galaxy-tab-a9-plus": {
+      "official": {
+        "price": 35799,
+        "url": "https://www.samsung.com/jp/tablets/galaxy-tab-a/galaxy-tab-a9-plus-wi-fi-graphite-64gb-sm-x210nzaaxjp/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 29800,
+        "url": "https://www.amazon.co.jp/s?k=Galaxy+Tab+A9%2B&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 31800,
+        "url": "https://search.rakuten.co.jp/search/mall/Galaxy+Tab+A9%2B/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 21000,
+        "url": "https://jp.mercari.com/search?keyword=Galaxy%20Tab%20A9%2B&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 23800,
+        "url": "https://iosys.co.jp/items?q=Galaxy+Tab+A9%2B",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "lenovo-legion-tab-gen3": {
+      "official": {
+        "price": 79860,
+        "url": "https://www.lenovo.com/jp/ja/tablets/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 76800,
+        "url": "https://www.amazon.co.jp/s?k=Lenovo+Legion+Tab+Gen+3&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 78800,
+        "url": "https://search.rakuten.co.jp/search/mall/Lenovo+Legion+Tab+Gen+3/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 62000,
+        "url": "https://jp.mercari.com/search?keyword=Lenovo%20Legion%20Tab%20Gen%203&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 66800,
+        "url": "https://iosys.co.jp/items?q=Lenovo+Legion+Tab+Gen+3",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "lenovo-legion-tab-gen5": {
+      "official": {
+        "price": 119680,
+        "url": "https://www.lenovo.com/jp/ja/tablets/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 116800,
+        "url": "https://www.amazon.co.jp/s?k=Lenovo+Legion+Tab+8.8&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 118800,
+        "url": "https://search.rakuten.co.jp/search/mall/Lenovo+Legion+Tab+8.8/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 94000,
+        "url": "https://jp.mercari.com/search?keyword=Lenovo%20Legion%20Tab%208.8&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 98800,
+        "url": "https://iosys.co.jp/items?q=Lenovo+Legion+Tab+8.8",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "lenovo-tab-plus": {
+      "official": {
+        "price": 49800,
+        "url": "https://www.lenovo.com/jp/ja/p/tablets/android-tablets/lenovo-tab-series/lenovo-tab-plus/len103l0024",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 44800,
+        "url": "https://www.amazon.co.jp/s?k=Lenovo+Tab+Plus&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 46800,
+        "url": "https://search.rakuten.co.jp/search/mall/Lenovo+Tab+Plus/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 33000,
+        "url": "https://jp.mercari.com/search?keyword=Lenovo%20Tab%20Plus&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 35800,
+        "url": "https://iosys.co.jp/items?q=Lenovo+Tab+Plus",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "lenovo-idea-tab-11": {
+      "official": {
+        "price": 32780,
+        "url": "https://www.lenovo.com/jp/ja/tablets/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 30800,
+        "url": "https://www.amazon.co.jp/s?k=Lenovo+Idea+Tab+11&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 31800,
+        "url": "https://search.rakuten.co.jp/search/mall/Lenovo+Idea+Tab+11/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 23500,
+        "url": "https://jp.mercari.com/search?keyword=Lenovo%20Idea%20Tab%2011&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 25800,
+        "url": "https://iosys.co.jp/items?q=Lenovo+Idea+Tab+11",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "lenovo-idea-tab-pro": {
+      "official": {
+        "price": 54780,
+        "url": "https://www.lenovo.com/jp/ja/tablets/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 49800,
+        "url": "https://www.amazon.co.jp/s?k=Lenovo+Idea+Tab+Pro&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 52800,
+        "url": "https://search.rakuten.co.jp/search/mall/Lenovo+Idea+Tab+Pro/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 39800,
+        "url": "https://jp.mercari.com/search?keyword=Lenovo%20Idea%20Tab%20Pro&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 43800,
+        "url": "https://iosys.co.jp/items?q=Lenovo+Idea+Tab+Pro",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "lenovo-yoga-tab-plus": {
+      "official": {
+        "price": 89980,
+        "url": "https://www.lenovo.com/jp/ja/tablets/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 84800,
+        "url": "https://www.amazon.co.jp/s?k=Lenovo+Yoga+Tab+Plus&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 87800,
+        "url": "https://search.rakuten.co.jp/search/mall/Lenovo+Yoga+Tab+Plus/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 68000,
+        "url": "https://jp.mercari.com/search?keyword=Lenovo%20Yoga%20Tab%20Plus&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 73800,
+        "url": "https://iosys.co.jp/items?q=Lenovo+Yoga+Tab+Plus",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "lenovo-tab-p12": {
+      "official": {
+        "price": 49800,
+        "url": "https://www.lenovo.com/jp/ja/tablets/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 42800,
+        "url": "https://www.amazon.co.jp/s?k=Lenovo+Tab+P12&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 44800,
+        "url": "https://search.rakuten.co.jp/search/mall/Lenovo+Tab+P12/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 29800,
+        "url": "https://jp.mercari.com/search?keyword=Lenovo%20Tab%20P12&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 33800,
+        "url": "https://iosys.co.jp/items?q=Lenovo+Tab+P12",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "lenovo-tab-m11": {
+      "official": {
+        "price": 34800,
+        "url": "https://www.lenovo.com/jp/ja/tablets/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 29800,
+        "url": "https://www.amazon.co.jp/s?k=Lenovo+Tab+M11&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 31800,
+        "url": "https://search.rakuten.co.jp/search/mall/Lenovo+Tab+M11/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 19800,
+        "url": "https://jp.mercari.com/search?keyword=Lenovo%20Tab%20M11&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 22800,
+        "url": "https://iosys.co.jp/items?q=Lenovo+Tab+M11",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "surface-pro-7": {
+      "official": {
+        "price": null,
+        "url": "https://www.microsoft.com/ja-jp/surface",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Surface+Pro+7+i5+8GB&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Surface+Pro+7+i5+8GB/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 35000,
+        "url": "https://jp.mercari.com/search?keyword=Surface%20Pro%207%20i5%208GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 41800,
+        "url": "https://iosys.co.jp/items?q=Surface+Pro+7+i5+8GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "surface-pro-8": {
+      "official": {
+        "price": null,
+        "url": "https://www.microsoft.com/ja-jp/surface",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Surface+Pro+8+i5+256GB&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Surface+Pro+8+i5+256GB/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 62000,
+        "url": "https://jp.mercari.com/search?keyword=Surface%20Pro%208%20i5%20256GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 69800,
+        "url": "https://iosys.co.jp/items?q=Surface+Pro+8+i5+256GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "surface-pro-9": {
+      "official": {
+        "price": null,
+        "url": "https://www.microsoft.com/ja-jp/surface",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 134800,
+        "url": "https://www.amazon.co.jp/s?k=Surface+Pro+9+i5+256GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 139800,
+        "url": "https://search.rakuten.co.jp/search/mall/Surface+Pro+9+i5+256GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 84000,
+        "url": "https://jp.mercari.com/search?keyword=Surface%20Pro%209%20i5%20256GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 92800,
+        "url": "https://iosys.co.jp/items?q=Surface+Pro+9+i5+256GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "surface-pro-11-lcd": {
+      "official": {
+        "price": 207680,
+        "url": "https://www.microsoft.com/ja-jp/surface/devices/surface-pro",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 179800,
+        "url": "https://www.amazon.co.jp/s?k=Surface+Pro+%E7%AC%AC11%E4%B8%96%E4%BB%A3+X+Plus&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 184800,
+        "url": "https://search.rakuten.co.jp/search/mall/Surface+Pro+%E7%AC%AC11%E4%B8%96%E4%BB%A3+X+Plus/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 132000,
+        "url": "https://jp.mercari.com/search?keyword=Surface%20Pro%20%E7%AC%AC11%E4%B8%96%E4%BB%A3%20X%20Plus&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 142800,
+        "url": "https://iosys.co.jp/items?q=Surface+Pro+%E7%AC%AC11%E4%B8%96%E4%BB%A3+X+Plus",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "surface-pro-11-oled": {
+      "official": {
+        "price": 295680,
+        "url": "https://www.microsoft.com/ja-jp/surface/devices/surface-pro",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 268000,
+        "url": "https://www.amazon.co.jp/s?k=Surface+Pro+%E7%AC%AC11%E4%B8%96%E4%BB%A3+OLED+X+Elite&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 274000,
+        "url": "https://search.rakuten.co.jp/search/mall/Surface+Pro+%E7%AC%AC11%E4%B8%96%E4%BB%A3+OLED+X+Elite/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 198000,
+        "url": "https://jp.mercari.com/search?keyword=Surface%20Pro%20%E7%AC%AC11%E4%B8%96%E4%BB%A3%20OLED%20X%20Elite&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 214800,
+        "url": "https://iosys.co.jp/items?q=Surface+Pro+%E7%AC%AC11%E4%B8%96%E4%BB%A3+OLED+X+Elite",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "surface-pro-12": {
+      "official": {
+        "price": 149380,
+        "url": "https://www.microsoft.com/ja-jp/surface/devices/surface-pro",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 144800,
+        "url": "https://www.amazon.co.jp/s?k=Surface+Pro+12%E3%82%A4%E3%83%B3%E3%83%81+Snapdragon&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 147800,
+        "url": "https://search.rakuten.co.jp/search/mall/Surface+Pro+12%E3%82%A4%E3%83%B3%E3%83%81+Snapdragon/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 115000,
+        "url": "https://jp.mercari.com/search?keyword=Surface%20Pro%2012%E3%82%A4%E3%83%B3%E3%83%81%20Snapdragon&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 122800,
+        "url": "https://iosys.co.jp/items?q=Surface+Pro+12%E3%82%A4%E3%83%B3%E3%83%81+Snapdragon",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "surface-go-3": {
+      "official": {
+        "price": null,
+        "url": "https://www.microsoft.com/ja-jp/surface",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Surface+Go+3&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Surface+Go+3/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 26000,
+        "url": "https://jp.mercari.com/search?keyword=Surface%20Go%203&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 31800,
+        "url": "https://iosys.co.jp/items?q=Surface+Go+3",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "surface-go-4": {
+      "official": {
+        "price": 96580,
+        "url": "https://www.microsoft.com/ja-jp/surface",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 89800,
+        "url": "https://www.amazon.co.jp/s?k=Surface+Go+4&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 92800,
+        "url": "https://search.rakuten.co.jp/search/mall/Surface+Go+4/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 64000,
+        "url": "https://jp.mercari.com/search?keyword=Surface%20Go%204&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 71800,
+        "url": "https://iosys.co.jp/items?q=Surface+Go+4",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "google-nexus-7-2012": {
+      "official": {
+        "price": null,
+        "url": "https://store.google.com/jp/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Nexus+7+2012&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Nexus+7+2012/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 2200,
+        "url": "https://jp.mercari.com/search?keyword=Nexus%207%202012&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 3480,
+        "url": "https://iosys.co.jp/items?q=Nexus+7+2012",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "google-nexus-7-2013": {
+      "official": {
+        "price": null,
+        "url": "https://store.google.com/jp/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Nexus+7+2013&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Nexus+7+2013/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 3800,
+        "url": "https://jp.mercari.com/search?keyword=Nexus%207%202013&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 4980,
+        "url": "https://iosys.co.jp/items?q=Nexus+7+2013",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "google-pixel-c": {
+      "official": {
+        "price": null,
+        "url": "https://store.google.com/jp/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Google+Pixel+C&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Google+Pixel+C/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 12800,
+        "url": "https://jp.mercari.com/search?keyword=Google%20Pixel%20C&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 15800,
+        "url": "https://iosys.co.jp/items?q=Google+Pixel+C",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "google-pixel-tablet": {
+      "official": {
+        "price": 68800,
+        "url": "https://store.google.com/jp/product/pixel_tablet",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 62800,
+        "url": "https://www.amazon.co.jp/s?k=Google+Pixel+Tablet+128GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 64800,
+        "url": "https://search.rakuten.co.jp/search/mall/Google+Pixel+Tablet+128GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 43000,
+        "url": "https://jp.mercari.com/search?keyword=Google%20Pixel%20Tablet%20128GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 46800,
+        "url": "https://iosys.co.jp/items?q=Google+Pixel+Tablet+128GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "fire-7-12": {
+      "official": {
+        "price": 8980,
+        "url": "https://www.amazon.co.jp/dp/B096WKKK2K",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 6980,
+        "url": "https://www.amazon.co.jp/s?k=Fire+7+%E7%AC%AC12%E4%B8%96%E4%BB%A3&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 8980,
+        "url": "https://search.rakuten.co.jp/search/mall/Fire+7+%E7%AC%AC12%E4%B8%96%E4%BB%A3/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 4500,
+        "url": "https://jp.mercari.com/search?keyword=Fire%207%20%E7%AC%AC12%E4%B8%96%E4%BB%A3&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 5480,
+        "url": "https://iosys.co.jp/items?q=Fire+7+%E7%AC%AC12%E4%B8%96%E4%BB%A3",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "fire-hd-8-12": {
+      "official": {
+        "price": 15980,
+        "url": "https://www.amazon.co.jp/dp/B0CVDP4BGH",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 12980,
+        "url": "https://www.amazon.co.jp/s?k=Fire+HD+8+%E7%AC%AC12%E4%B8%96%E4%BB%A3&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 15800,
+        "url": "https://search.rakuten.co.jp/search/mall/Fire+HD+8+%E7%AC%AC12%E4%B8%96%E4%BB%A3/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 8500,
+        "url": "https://jp.mercari.com/search?keyword=Fire%20HD%208%20%E7%AC%AC12%E4%B8%96%E4%BB%A3&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 9980,
+        "url": "https://iosys.co.jp/items?q=Fire+HD+8+%E7%AC%AC12%E4%B8%96%E4%BB%A3",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "fire-hd-10-11": {
+      "official": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": null,
+        "url": "https://www.amazon.co.jp/s?k=Fire+HD+10+%E7%AC%AC11%E4%B8%96%E4%BB%A3&rh=p_n_condition-type%3A2250547051",
+        "status": "search",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": null,
+        "url": "https://search.rakuten.co.jp/search/mall/Fire+HD+10+%E7%AC%AC11%E4%B8%96%E4%BB%A3/?s=2",
+        "status": "search",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 7500,
+        "url": "https://jp.mercari.com/search?keyword=Fire%20HD%2010%20%E7%AC%AC11%E4%B8%96%E4%BB%A3&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 8980,
+        "url": "https://iosys.co.jp/items?q=Fire+HD+10+%E7%AC%AC11%E4%B8%96%E4%BB%A3",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "fire-hd-10": {
+      "official": {
+        "price": 19980,
+        "url": "https://www.amazon.co.jp/dp/B0BL5M5C4K",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 17980,
+        "url": "https://www.amazon.co.jp/s?k=Fire+HD+10+%E7%AC%AC13%E4%B8%96%E4%BB%A3&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 19800,
+        "url": "https://search.rakuten.co.jp/search/mall/Fire+HD+10+%E7%AC%AC13%E4%B8%96%E4%BB%A3/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 11800,
+        "url": "https://jp.mercari.com/search?keyword=Fire%20HD%2010%20%E7%AC%AC13%E4%B8%96%E4%BB%A3&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 13800,
+        "url": "https://iosys.co.jp/items?q=Fire+HD+10+%E7%AC%AC13%E4%B8%96%E4%BB%A3",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "fire-max-11": {
+      "official": {
+        "price": 34980,
+        "url": "https://www.amazon.co.jp/dp/B0B2SD8BVX",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 29980,
+        "url": "https://www.amazon.co.jp/s?k=Fire+Max+11+64GB&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 33800,
+        "url": "https://search.rakuten.co.jp/search/mall/Fire+Max+11+64GB/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 21500,
+        "url": "https://jp.mercari.com/search?keyword=Fire%20Max%2011%2064GB&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 23800,
+        "url": "https://iosys.co.jp/items?q=Fire+Max+11+64GB",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "oppo-pad-air": {
+      "official": {
+        "price": null,
+        "url": "https://www.oppo.com/jp/accessories/oppo-pad-air/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 29800,
+        "url": "https://www.amazon.co.jp/s?k=OPPO+Pad+Air&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 31800,
+        "url": "https://search.rakuten.co.jp/search/mall/OPPO+Pad+Air/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 15800,
+        "url": "https://jp.mercari.com/search?keyword=OPPO%20Pad%20Air&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 18800,
+        "url": "https://iosys.co.jp/items?q=OPPO+Pad+Air",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "oppo-pad-2": {
+      "official": {
+        "price": 89800,
+        "url": "https://www.oppo.com/jp/accessories/oppo-pad-2/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 69800,
+        "url": "https://www.amazon.co.jp/s?k=OPPO+Pad+2&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 72800,
+        "url": "https://search.rakuten.co.jp/search/mall/OPPO+Pad+2/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 49800,
+        "url": "https://jp.mercari.com/search?keyword=OPPO%20Pad%202&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 54800,
+        "url": "https://iosys.co.jp/items?q=OPPO+Pad+2",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "oppo-pad-3-matte": {
+      "official": {
+        "price": 79800,
+        "url": "https://www.oppo.com/jp/accessories/oppo-pad-3-matte-display-edition/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 74800,
+        "url": "https://www.amazon.co.jp/s?k=OPPO+Pad+3+Matte+Display&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 76800,
+        "url": "https://search.rakuten.co.jp/search/mall/OPPO+Pad+3+Matte+Display/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 58000,
+        "url": "https://jp.mercari.com/search?keyword=OPPO%20Pad%203%20Matte%20Display&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 62800,
+        "url": "https://iosys.co.jp/items?q=OPPO+Pad+3+Matte+Display",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "oneplus-pad": {
+      "official": {
+        "price": null,
+        "url": "https://www.oneplus.com/",
+        "status": "discontinued",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 64800,
+        "url": "https://www.amazon.co.jp/s?k=OnePlus+Pad&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 68800,
+        "url": "https://search.rakuten.co.jp/search/mall/OnePlus+Pad/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 45000,
+        "url": "https://jp.mercari.com/search?keyword=OnePlus%20Pad&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 49800,
+        "url": "https://iosys.co.jp/items?q=OnePlus+Pad",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "oneplus-pad-2": {
+      "official": {
+        "price": 84800,
+        "url": "https://www.oneplus.com/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 79800,
+        "url": "https://www.amazon.co.jp/s?k=OnePlus+Pad+2&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 82800,
+        "url": "https://search.rakuten.co.jp/search/mall/OnePlus+Pad+2/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 62000,
+        "url": "https://jp.mercari.com/search?keyword=OnePlus%20Pad%202&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 67800,
+        "url": "https://iosys.co.jp/items?q=OnePlus+Pad+2",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "huawei-matepad-115": {
+      "official": {
+        "price": 48800,
+        "url": "https://consumer.huawei.com/jp/tablets/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 44800,
+        "url": "https://www.amazon.co.jp/s?k=HUAWEI+MatePad+11.5&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 46800,
+        "url": "https://search.rakuten.co.jp/search/mall/HUAWEI+MatePad+11.5/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 32000,
+        "url": "https://jp.mercari.com/search?keyword=HUAWEI%20MatePad%2011.5&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 35800,
+        "url": "https://iosys.co.jp/items?q=HUAWEI+MatePad+11.5",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "huawei-matepad-pro-132": {
+      "official": {
+        "price": 139800,
+        "url": "https://consumer.huawei.com/jp/tablets/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 128000,
+        "url": "https://www.amazon.co.jp/s?k=HUAWEI+MatePad+Pro+13.2&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 132000,
+        "url": "https://search.rakuten.co.jp/search/mall/HUAWEI+MatePad+Pro+13.2/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 89000,
+        "url": "https://jp.mercari.com/search?keyword=HUAWEI%20MatePad%20Pro%2013.2&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 96800,
+        "url": "https://iosys.co.jp/items?q=HUAWEI+MatePad+Pro+13.2",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "nec-lavie-tab-t11": {
+      "official": {
+        "price": 54780,
+        "url": "https://www.nec-lavie.jp/products/tablet/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 48800,
+        "url": "https://www.amazon.co.jp/s?k=NEC+LAVIE+Tab+T11&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 51800,
+        "url": "https://search.rakuten.co.jp/search/mall/NEC+LAVIE+Tab+T11/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 35000,
+        "url": "https://jp.mercari.com/search?keyword=NEC%20LAVIE%20Tab%20T11&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 38800,
+        "url": "https://iosys.co.jp/items?q=NEC+LAVIE+Tab+T11",
+        "status": "estimated",
+        "diff": 0
+      }
+    },
+    "alldocube-iplay60-mini-turbo": {
+      "official": {
+        "price": 26999,
+        "url": "https://www.alldocube.com/jp/",
+        "status": "official",
+        "diff": 0
+      },
+      "amazon": {
+        "price": 22999,
+        "url": "https://www.amazon.co.jp/s?k=ALLDOCUBE+iPlay+60+mini+Turbo&rh=p_n_condition-type%3A2250547051",
+        "status": "estimated",
+        "diff": 0
+      },
+      "rakuten": {
+        "price": 24999,
+        "url": "https://search.rakuten.co.jp/search/mall/ALLDOCUBE+iPlay+60+mini+Turbo/?s=2",
+        "status": "estimated",
+        "diff": 0
+      },
+      "mercari": {
+        "price": 17800,
+        "url": "https://jp.mercari.com/search?keyword=ALLDOCUBE%20iPlay%2060%20mini%20Turbo&status=on_sale&category_id=96",
+        "status": "estimated",
+        "diff": 0
+      },
+      "usedShop": {
+        "price": 19800,
+        "url": "https://iosys.co.jp/items?q=ALLDOCUBE+iPlay+60+mini+Turbo",
+        "status": "estimated",
+        "diff": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TABLET BENCH — タブレット横断スペック＆価格比較</title>
+  <meta name="description" content="iPad・Xiaomi Pad・Galaxy Tab・Lenovo・Surfaceなど主要タブレットを最大5台まで横並び比較。各スペックの1〜3位を金・銀・銅で自動判定し、新品・中古の実勢価格リンクまで一望できます。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#comparison-section">比較表へスキップ</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-block">
+        <div class="brand-mark" aria-hidden="true">
+          <span class="mark-frame"></span>
+          <span class="mark-rule"></span>
+        </div>
+        <div>
+          <p class="brand-kicker">HARDWARE COMPARISON BENCH</p>
+          <h1 class="brand-title">TABLET BENCH <span class="brand-sub">タブレット横断比較</span></h1>
+        </div>
+      </div>
+
+      <div class="header-meta">
+        <div class="price-sync-pill" id="price-sync-status" aria-live="polite">
+          <span class="sync-dot" aria-hidden="true"></span>
+          <span id="price-updated-label">価格データ読込中...</span>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm" id="share-url-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          比較URLをコピー
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <!-- 1. 最上部：タブレット選択エリア -->
+    <section class="picker-section" aria-labelledby="picker-heading">
+      <div class="container">
+        <div class="picker-shell">
+          <div class="picker-top">
+            <div class="picker-title-group">
+              <div class="step-label">STEP 1</div>
+              <h2 id="picker-heading" class="picker-heading">比較するタブレットを選ぶ</h2>
+              <span class="slot-counter" id="slot-counter" aria-live="polite">0 / 5台 選択中</span>
+            </div>
+
+            <div class="picker-actions">
+              <button type="button" class="btn btn-ghost btn-sm" id="toggle-picker-btn" aria-expanded="true" aria-controls="picker-body">
+                <span id="toggle-picker-label">一覧を折りたたむ</span>
+                <svg class="chevron-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- 選択中スロット（1〜5枠） -->
+          <div class="selected-tray" aria-label="現在選択中のタブレット一覧">
+            <div class="selected-slots" id="selected-slots"></div>
+            <div class="tray-controls">
+              <button type="button" class="btn btn-ghost btn-xs" id="reset-default-btn">おすすめ3台に戻す</button>
+              <button type="button" class="btn btn-ghost btn-xs" id="clear-all-btn">すべて外す</button>
+            </div>
+          </div>
+
+          <!-- 折りたたみ可能な選択カタログ本体 -->
+          <div class="picker-body" id="picker-body">
+            <!-- プリセット比較 -->
+            <div class="preset-bar">
+              <span class="preset-label">定番セット:</span>
+              <div class="preset-list" id="preset-list"></div>
+            </div>
+
+            <!-- メーカー絞り込み + 検索 + 並び替え -->
+            <div class="filter-bar">
+              <div class="brand-tabs" id="brand-tabs" role="tablist" aria-label="メーカーで絞り込む"></div>
+              <div class="filter-right-controls">
+                <div class="search-box">
+                  <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                  <input type="search" id="tablet-search" placeholder="機種名・チップで検索（例: M4, OLED）" aria-label="タブレットを検索">
+                </div>
+                <select id="sort-select" class="sort-select" aria-label="並び替え">
+                  <option value="newest">新しい順（最新→初代）</option>
+                  <option value="oldest">古い順（初代→最新）</option>
+                  <option value="price-asc">価格が安い順</option>
+                  <option value="perf-desc">性能スコアが高い順</option>
+                  <option value="weight-asc">軽い順</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- シリーズ絞り込み（iPad / mini / Air / Pro / Xiaomi Pad / Redmi Pad 等） -->
+            <div class="series-bar" id="series-bar" aria-label="シリーズで絞り込む"></div>
+
+            <!-- 対応タブレット一覧グリッド -->
+            <div class="tablet-grid" id="tablet-grid" role="group" aria-label="対応タブレット一覧"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 下部：横並びスペック＆価格比較エリア -->
+    <section class="comparison-section" id="comparison-section" aria-labelledby="comparison-heading">
+      <div class="container">
+        <div class="comparison-toolbar">
+          <div class="comparison-title-area">
+            <div class="step-label">STEP 2</div>
+            <h2 id="comparison-heading" class="comparison-heading">スペック＆価格 横並び比較</h2>
+          </div>
+
+          <div class="legend-and-controls">
+            <div class="medal-legend" aria-label="順位の色分け凡例">
+              <span class="legend-item legend-gold"><span class="rank-pip pip-1" aria-hidden="true">1</span>1位 金</span>
+              <span class="legend-item legend-silver"><span class="rank-pip pip-2" aria-hidden="true">2</span>2位 銀</span>
+              <span class="legend-item legend-bronze"><span class="rank-pip pip-3" aria-hidden="true">3</span>3位 銅</span>
+            </div>
+
+            <div class="toolbar-divider" aria-hidden="true"></div>
+
+            <div class="screen-pref-group" role="group" aria-label="画面サイズの優位基準">
+              <span class="control-label">画面サイズ評価:</span>
+              <div class="segmented" id="screen-pref-segmented">
+                <button type="button" class="seg-btn is-active" data-pref="larger" aria-pressed="true">大画面が上</button>
+                <button type="button" class="seg-btn" data-pref="smaller" aria-pressed="false">小型が上</button>
+                <button type="button" class="seg-btn" data-pref="none" aria-pressed="false">判定なし</button>
+              </div>
+            </div>
+
+            <label class="diff-toggle">
+              <input type="checkbox" id="diff-only-toggle">
+              <span>差がある項目のみ</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- 比較テーブル描画先 -->
+        <div class="table-frame" id="comparison-container"></div>
+
+        <!-- 価格データ取得仕様の注記 -->
+        <aside class="price-footnote" aria-label="価格データの自動更新について">
+          <div class="footnote-grid">
+            <div>
+              <h3>価格の自動更新とリンクについて</h3>
+              <p>表示された各ストアの金額をクリックすると、公式ストア・Amazon・楽天市場・メルカリ・中古専門店の該当ページへ直接移動します。価格データは <strong>GitHub Actions</strong> により毎日自動更新され、最新実勢価格が反映されます（API未設定時やボット制限時は参考相場と検索直リンクを表示）。</p>
+            </div>
+            <div>
+              <h3>金・銀・銅の判定ルール</h3>
+              <p>2台以上を比較すると、性能・画面・バッテリー等は<strong>数値が高いほど上位</strong>、本体重量・薄さ・新品/中古価格は<strong>低い（軽い・安い）ほど上位</strong>として1位（金）・2位（銀）・3位（銅）を自動判定します。全機種が同値の項目にはメダルを表示しません。</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>TABLET BENCH — Static site powered by GitHub Pages &amp; GitHub Actions.</p>
+      <p class="footer-note">スペック・価格は各社公開情報およびストア実勢値に基づく目安です。購入前にリンク先で最新構成・在庫をご確認ください。</p>
+    </div>
+  </footer>
+
+  <!-- トースト通知 -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./scripts/app.js"></script>
+</body>
+</html>
