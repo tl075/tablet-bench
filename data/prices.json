@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:02:02+09:00",
+  "updatedAt": "2026-12-14T18:27:24+09:00",
   "updateMode": "github-actions-public",
   "note": "GitHub Actions（updater/update_prices.py）により毎日自動更新されます。終売モデルは中古相場と検索リンクを表示します。",
   "items": {
